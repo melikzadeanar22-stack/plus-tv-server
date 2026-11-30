@@ -46,7 +46,7 @@ app.get("/proxy", async (req, res) => {
       return res.status(403).send("Source not allowed");
     }
 
-    const response = await fetch(url, {
+    const response = await fetch(url, }
       redirect: "manual"
     });
 

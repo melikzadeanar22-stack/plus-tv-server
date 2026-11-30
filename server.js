@@ -70,7 +70,7 @@ app.get("/proxy", async (req, res) => {
 
       const proxyURL = (uri) => {
         const absolute = new URL(uri, url).toString();
-        return "/proxy?url=" + encodeURIComponent(absolute);
+        return "https://plus-tv-server.onrender.com/proxy?url=" + encodeURIComponent(absolute);
       };
 
       playlist = playlist

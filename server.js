@@ -113,4 +113,3 @@ app.get('/proxy', async (req, res) => {
 app.listen(PORT, () => {
     console.log(`Server running on port ${PORT}`);
 });
- Be bu kod necedi
